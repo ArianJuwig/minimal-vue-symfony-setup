@@ -56,8 +56,12 @@ Encore
         config.corejs = '3.38';
     })
 
+    .enableVueLoader(() => {}, {
+        runtimeCompilerBuild: false
+    })
+
     // enables Sass/SCSS support
-    //.enableSassLoader()
+    .enableSassLoader()
 
     // uncomment if you use TypeScript
     //.enableTypeScriptLoader()
