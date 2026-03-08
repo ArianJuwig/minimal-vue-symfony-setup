@@ -1,4 +1,4 @@
-# AI Agency
+# Minimal Vue Symfony Setup
 
 A Symfony 7.4 backend with a Vue 3 SPA frontend. Symfony serves a single Twig template that mounts the Vue app — all UI logic lives in `assets/`.
 
